@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS — discover games, explore reviews, and build your next gaming list.">
+  <title>NEXUS — The Gaming Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Nexus home"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#discover">Discover</a>
+      <a class="nav-link" href="#news">News</a>
+      <a class="nav-link" href="#community">Community</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Open search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <a class="saved-link" href="#discover"><span class="saved-icon">♡</span><span>Saved</span><b id="savedCount">0</b></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+        <h1>LEVEL UP<br><span>YOUR WORLD.</span></h1>
+        <p class="hero-text">Find your next obsession. Explore the games worth playing, catch the latest drops, and keep your gaming world in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#discover">Explore games <span>↗</span></a>
+          <a class="button button-ghost" href="#news"><span class="play-icon">▶</span> What's new</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>250<span>+</span></strong><small>GAMES TO EXPLORE</small></div>
+          <i></i>
+          <div><strong>35<span>K</span></strong><small>GAMERS & COUNTING</small></div>
+          <i></i>
+          <div><strong>4.9<span>/5</span></strong><small>COMMUNITY RATING</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-tag"><span class="tag-line"></span><div><small>FEATURED THIS WEEK</small><strong>THE NEW FRONTIER</strong></div></div>
+        <div class="hero-vertical">DISCOVER · PLAY · REPEAT</div>
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      </div>
+      <div class="hero-bottom-label"><span>01</span> / 04 <span class="bottom-line"></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="ticker" aria-label="Gaming highlights"><div class="ticker-track">
+      <span>DISCOVER YOUR NEXT GAME</span><b>✳</b><span>STAY IN THE LOOP</span><b>✳</b><span>PLAY WITHOUT LIMITS</span><b>✳</b><span>DISCOVER YOUR NEXT GAME</span><b>✳</b><span>STAY IN THE LOOP</span><b>✳</b><span>PLAY WITHOUT LIMITS</span><b>✳</b>
+    </div></section>
+
+    <section class="section-wrap discover-section" id="discover">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE NEXUS LIBRARY</div><h2>FIND YOUR <span>GAME.</span></h2></div>
+        <p>From massive open worlds to competitive arenas —<br>there's something waiting for you.</p>
+      </div>
+      <div class="filter-row">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-chip active" data-filter="All">All games <span>08</span></button>
+          <button class="filter-chip" data-filter="Action">Action</button>
+          <button class="filter-chip" data-filter="RPG">RPG</button>
+          <button class="filter-chip" data-filter="Racing">Racing</button>
+          <button class="filter-chip" data-filter="Shooter">Shooter</button>
+        </div>
+        <label class="sort-wrap">SORT BY <select id="sortSelect"><option value="featured">Featured</option><option value="rating">Top rated</option><option value="name">Name A–Z</option></select></label>
+      </div>
+      <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>No games match that search. Try another title or category.</div>
+      <div class="library-footer"><span>SHOWING <b id="shownCount">08</b> GAMES</span><span class="library-line"></span><span>MORE ADVENTURES COMING SOON <b>↗</b></span></div>
+    </section>
+
+    <section class="spotlight section-wrap">
+      <div class="spotlight-image"></div>
+      <div class="spotlight-content"><div class="eyebrow"><span class="live-dot"></span> EDITOR'S SPOTLIGHT</div><h2>BEYOND<br>THE <span>KNOWN.</span></h2><p>Some games don't just give you a world to explore. They give you a world to get lost in. This is your sign to take the long way around.</p><a class="text-link" href="#discover">Explore the collection <span>↗</span></a></div>
+      <div class="spotlight-index">N / 002</div>
+    </section>
+
+    <section class="section-wrap news-section" id="news">
+      <div class="section-heading"><div><div class="eyebrow">FRESH FROM THE FEED</div><h2>THE LATEST <span>DROP.</span></h2></div><a class="text-link" href="#community">Join the conversation <span>↗</span></a></div>
+      <div class="news-grid">
+        <article class="news-card news-feature"><div class="news-image news-image-one"><span class="news-category">INDUSTRY</span></div><div class="news-meta"><span>FEATURED STORY</span><span>06 MIN READ</span></div><h3>THE NEXT GENERATION OF OPEN WORLDS IS CLOSER THAN YOU THINK</h3><p>Why bigger isn't always better — and how the next wave of games is changing exploration.</p><a href="#community" class="text-link">Read the story <span>↗</span></a></article>
+        <article class="news-card"><div class="news-image news-image-two"><span class="news-category">COMMUNITY</span></div><div class="news-meta"><span>COMMUNITY SPOTLIGHT</span><span>04 MIN READ</span></div><h3>THE PLAYERS MAKING THE GAME</h3><p>Meet the creators turning their favourite games into something more.</p><a href="#community" class="text-link">Read the story <span>↗</span></a></article>
+        <article class="news-card"><div class="news-image news-image-three"><span class="news-category">UPDATES</span></div><div class="news-meta"><span>WHAT'S NEW</span><span>03 MIN READ</span></div><h3>YOUR WEEKLY CHECKPOINT</h3><p>Fresh releases, updates and worlds worth keeping on your radar.</p><a href="#community" class="text-link">Read the story <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="community section-wrap" id="community">
+      <div class="community-panel"><div class="community-glow"></div><div class="eyebrow">THE GAME IS BETTER TOGETHER</div><h2>YOUR PEOPLE.<br>YOUR <span>PLAYGROUND.</span></h2><p>Good games bring people together. Get in on the conversation, share your picks, and find your next squad.</p><a class="button button-primary" href="mailto:hello@nexus.example">Get in touch <span>↗</span></a><div class="community-stamp">NEXUS<br>COMMUNITY<br>EST. 2026</div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">N</span><span>NEXUS<span class="brand-dot">.</span></span></a>
+    <p>BUILT FOR THE LOVE OF PLAY.</p>
+    <div class="footer-links"><a href="#home">HOME</a><a href="#discover">GAMES</a><a href="#news">NEWS</a><a href="#community">CONTACT</a></div>
+    <small>© <span id="year"></span> NEXUS. A student project demo.</small>
+  </footer>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-panel"><button class="close-search" id="closeSearch" aria-label="Close search">×</button><div class="eyebrow">SEARCH THE LIBRARY</div><label for="gameSearch">WHAT ARE YOU PLAYING?</label><input id="gameSearch" type="search" placeholder="Search games, genres..." autocomplete="off"><p>TRY: ACTION, RPG, RACING</p></div>
+  </div>
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true">
+    <div class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close details">×</button><div class="modal-art" id="modalArt"></div><div class="modal-info"><div class="eyebrow" id="modalGenre">GAME DETAILS</div><h2 id="modalTitle">Game title</h2><p id="modalDescription"></p><div class="modal-facts"><span>RATING <b id="modalRating"></b></span><span>PLATFORM <b id="modalPlatform"></b></span><span>GENRE <b id="modalCategory"></b></span></div><button class="button button-primary" id="modalSave">♡ Add to saved <span>+</span></button></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
